@@ -1,0 +1,95 @@
+{
+  "common": {
+    "name": "loadcontroller",
+    "version": "0.0.1",
+    "news": {
+      "0.0.1": {
+        "en": "Initial release",
+        "de": "Erstveröffentlichung",
+        "ru": "Начальная версия",
+        "pt": "Versão inicial",
+        "nl": "Eerste uitgave",
+        "fr": "Version initiale",
+        "it": "Versione iniziale",
+        "es": "Versión inicial",
+        "pl": "Pierwsze wydanie",
+        "uk": "Початковий випуск",
+        "zh-cn": "初版"
+      }
+    },
+    "title": "Load Controller",
+    "titleLang": {
+      "en": "Load Controller",
+      "de": "Lastensteuerung",
+      "ru": "Контроллер нагрузки",
+      "pt": "Controlador de carga",
+      "nl": "Lastcontroller",
+      "fr": "Contrôleur de charge",
+      "it": "Controllore di carico",
+      "es": "Controlador de carga",
+      "pl": "Sterownik obciążenia",
+      "uk": "Контролер навантаження",
+      "zh-cn": "负载控制器"
+    },
+    "desc": {
+      "en": "Manages loads to prevent circuit overloads",
+      "de": "Verwaltet Lasten, um eine Überlastung des Stromkreises zu verhindern",
+      "ru": "Управляет нагрузками для предотвращения перегрузок цепи",
+      "pt": "Gerencia cargas para evitar sobrecargas no circuito",
+      "nl": "Beheert belastingen om overbelasting van het circuit te voorkomen",
+      "fr": "Gère les charges pour éviter les surcharges de circuit",
+      "it": "Gestisce i carichi per prevenire sovraccarichi del circuito",
+      "es": "Gestiona las cargas para evitar sobrecargas en el circuito",
+      "pl": "Zarządza obciążeniami, aby zapobiec przeciążeniom obwodu",
+      "uk": "Керує навантаженнями для запобігання перевантаженню ланцюга",
+      "zh-cn": "管理负载以防止电路过载"
+    },
+    "authors": [
+      "your name <your@email.com>"
+    ],
+    "platform": "Javascript/Node.js",
+    "mode": "daemon",
+    "loglevel": "info",
+    "readme": "https://github.com/ioBroker/ioBroker.loadcontroller/blob/master/README.md",
+    "icon": "loadcontroller.svg",
+    "dataSource": "push",
+    "tier": 3,
+    "nogit": true,
+    "adminUI": {
+      "config": "json"
+    },
+    "keywords": [
+      "load",
+      "power",
+      "management",
+      "overload"
+    ],
+    "connectionType": "local",
+    "enabled": true,
+    "compact": true,
+    "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.loadcontroller/master/admin/loadcontroller.svg",
+    "type": "energy",
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.19"
+      }
+    ],
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.17"
+      }
+    ]
+  },
+  "native": {
+    "circuits": [],
+    "loads": []
+  },
+  "objects": [],
+  "instanceObjects": [
+
+  ]
+}

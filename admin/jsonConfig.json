@@ -1,0 +1,96 @@
+{
+    "type": "tabs",
+    "i18n": true,
+    "items": {
+        "circuits": {
+            "type": "panel",
+            "label": "Circuits",
+            "items": {
+                "circuits": {
+                    "type": "table",
+                    "label": "Circuits",
+                    "items": [
+                        {
+                            "type": "text",
+                            "attr": "name",
+                            "label": "Name",
+                            "width": "20%"
+                        },
+                        {
+                            "type": "checkbox",
+                            "attr": "active",
+                            "label": "Active",
+                            "width": "10%"
+                        },
+                        {
+                            "type": "number",
+                            "attr": "maxPower",
+                            "label": "Max Power (W)",
+                            "width": "20%"
+                        },
+                        {
+                            "type": "text",
+                            "attr": "meterId",
+                            "label": "Meter ID",
+                            "width": "30%"
+                        },
+                        {
+                            "type": "number",
+                            "attr": "reserve",
+                            "label": "Reserve (W)",
+                            "width": "20%"
+                        }
+                    ]
+                }
+            }
+        },
+        "loads": {
+            "type": "panel",
+            "label": "Loads",
+            "items": {
+                "loads": {
+                    "type": "table",
+                    "label": "Loads",
+                    "items": [
+                        {
+                            "type": "text",
+                            "attr": "name",
+                            "label": "Name",
+                            "width": "20%"
+                        },
+                        {
+                            "type": "text",
+                            "attr": "circuit",
+                            "label": "Circuit",
+                            "width": "20%"
+                        },
+                        {
+                            "type": "number",
+                            "attr": "priority",
+                            "label": "Priority",
+                            "width": "15%"
+                        },
+                        {
+                            "type": "text",
+                            "attr": "switchId",
+                            "label": "Switch ID",
+                            "width": "25%"
+                        },
+                        {
+                            "type": "number",
+                            "attr": "estimatedPower",
+                            "label": "Estimated Power (W)",
+                            "width": "20%"
+                        },
+                        {
+                            "type": "checkbox",
+                            "attr": "sheddable",
+                            "label": "Sheddable",
+                            "width": "10%"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}
